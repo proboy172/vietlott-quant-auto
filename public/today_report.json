@@ -1,77 +1,77 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "status": "ACTIVE_BUY",
-  "primary_matrix_game": "Power 6/55",
-  "detected_jackpot_billion": 30.0,
+  "primary_matrix_game": "Mega 6/45",
+  "detected_jackpot_billion": 12.0,
   "total_cost_vnd": 20000,
-  "decision_summary": "[Power 6/55] Tín hiệu XÁC SUẤT TỐT (Top3 Score=1.203, 0 bóng Overdue) -> Quyết định đầu tư 2 vé (20.000đ) để phân tán rủi ro, phủ 9 số. (Chi phi: 20,000d)",
+  "decision_summary": "[Mega 6/45] Tín hiệu XÁC SUẤT TỐT (Top3 Score=1.209, 0 bóng Overdue) -> Quyết định đầu tư 2 vé (20.000đ) để phân tán rủi ro, phủ 10 số. (Chi phi: 20,000d)",
   "sms_commands": [
-    "655 K1 S 01 18 36 38 39 55",
-    "655 K1 S 05 18 20 36 39 50"
+    "645 K1 S 01 15 20 23 36 40",
+    "645 K1 S 01 14 22 31 36 43"
   ],
   "tickets_detail": [
     {
-      "game": "Power 6/55",
+      "game": "Mega 6/45",
       "detail": {
         "ticket_index": 1,
         "role": "Trục chính (Core Quant Anchor)",
         "numbers": [
           1,
-          18,
-          36,
-          38,
-          39,
-          55
-        ],
-        "formatted": "01 18 36 38 39 55",
-        "quant_score": 8.1854,
-        "metrics": {
-          "sum": 187,
-          "odd_even": "3:3",
-          "low_high": "2:4",
-          "ac_value": 8,
-          "anti_crowd_gt31": 4,
-          "decades": 4,
-          "consec_pairs": 1,
-          "unique_last_digits": 5
-        },
-        "sms": "655 K1 S 01 18 36 38 39 55"
-      }
-    },
-    {
-      "game": "Power 6/55",
-      "detail": {
-        "ticket_index": 2,
-        "role": "Phân tán bù trừ (Diversity Hedge)",
-        "numbers": [
-          5,
-          18,
+          15,
           20,
+          23,
           36,
-          39,
-          50
+          40
         ],
-        "formatted": "05 18 20 36 39 50",
-        "quant_score": 8.27,
+        "formatted": "01 15 20 23 36 40",
+        "quant_score": 8.1833,
         "metrics": {
-          "sum": 168,
-          "odd_even": "2:4",
+          "sum": 135,
+          "odd_even": "3:3",
           "low_high": "3:3",
           "ac_value": 10,
-          "anti_crowd_gt31": 3,
+          "anti_crowd_gt31": 2,
           "decades": 5,
           "consec_pairs": 0,
           "unique_last_digits": 5
         },
-        "sms": "655 K1 S 05 18 20 36 39 50"
+        "sms": "645 K1 S 01 15 20 23 36 40"
+      }
+    },
+    {
+      "game": "Mega 6/45",
+      "detail": {
+        "ticket_index": 2,
+        "role": "Phân tán bù trừ (Diversity Hedge)",
+        "numbers": [
+          1,
+          14,
+          22,
+          31,
+          36,
+          43
+        ],
+        "formatted": "01 14 22 31 36 43",
+        "quant_score": 8.1447,
+        "metrics": {
+          "sum": 147,
+          "odd_even": "3:3",
+          "low_high": "3:3",
+          "ac_value": 9,
+          "anti_crowd_gt31": 2,
+          "decades": 5,
+          "consec_pairs": 0,
+          "unique_last_digits": 5
+        },
+        "sms": "645 K1 S 01 14 22 31 36 43"
       }
     }
   ],
   "sensitive": true,
   "distribution": "licensed_device_api_only",
-  "generated_at": "2026-11-28T20:50:33+07:00",
-  "rotation_date": "2026-11-28",
-  "latest_draw_date": "2026-11-28",
+  "generated_at": "2026-11-29T20:56:17+07:00",
+  "rotation_date": "2026-11-29",
+  "latest_draw_date": "2026-11-29",
   "avoided_recent_tickets": true,
   "config_applied": {
     "game": "auto",
