@@ -1,17 +1,77 @@
 {
-  "date": "2026-11-30",
-  "status": "REST_DAY",
-  "primary_matrix_game": "Nghi quay (Thu 2)",
-  "detected_jackpot_billion": 0.0,
-  "total_cost_vnd": 0,
-  "decision_summary": "Hom nay khong co lich quay (nghi).",
-  "sms_commands": [],
-  "tickets_detail": [],
+  "date": "2026-12-02",
+  "status": "ACTIVE_BUY",
+  "primary_matrix_game": "Mega 6/45",
+  "detected_jackpot_billion": 12.0,
+  "total_cost_vnd": 20000,
+  "decision_summary": "[Mega 6/45] Tín hiệu XÁC SUẤT TỐT (Top3 Score=1.209, 0 bóng Overdue) -> Quyết định đầu tư 2 vé (20.000đ) để phân tán rủi ro, phủ 9 số. (Chi phi: 20,000d)",
+  "sms_commands": [
+    "645 K1 S 01 14 20 23 36 40",
+    "645 K1 S 01 20 22 31 36 44"
+  ],
+  "tickets_detail": [
+    {
+      "game": "Mega 6/45",
+      "detail": {
+        "ticket_index": 1,
+        "role": "Trục chính (Core Quant Anchor)",
+        "numbers": [
+          1,
+          14,
+          20,
+          23,
+          36,
+          40
+        ],
+        "formatted": "01 14 20 23 36 40",
+        "quant_score": 8.3113,
+        "metrics": {
+          "sum": 134,
+          "odd_even": "2:4",
+          "low_high": "3:3",
+          "ac_value": 8,
+          "anti_crowd_gt31": 2,
+          "decades": 5,
+          "consec_pairs": 0,
+          "unique_last_digits": 5
+        },
+        "sms": "645 K1 S 01 14 20 23 36 40"
+      }
+    },
+    {
+      "game": "Mega 6/45",
+      "detail": {
+        "ticket_index": 2,
+        "role": "Phân tán bù trừ (Diversity Hedge)",
+        "numbers": [
+          1,
+          20,
+          22,
+          31,
+          36,
+          44
+        ],
+        "formatted": "01 20 22 31 36 44",
+        "quant_score": 8.1662,
+        "metrics": {
+          "sum": 154,
+          "odd_even": "2:4",
+          "low_high": "3:3",
+          "ac_value": 10,
+          "anti_crowd_gt31": 2,
+          "decades": 4,
+          "consec_pairs": 0,
+          "unique_last_digits": 5
+        },
+        "sms": "645 K1 S 01 20 22 31 36 44"
+      }
+    }
+  ],
   "sensitive": true,
   "distribution": "licensed_device_api_only",
-  "generated_at": "2026-11-30T23:31:50+07:00",
-  "rotation_date": "2026-11-30",
-  "latest_draw_date": null,
+  "generated_at": "2026-12-02T06:26:22+07:00",
+  "rotation_date": "2026-12-02",
+  "latest_draw_date": "2026-11-29",
   "avoided_recent_tickets": true,
   "config_applied": {
     "game": "auto",
